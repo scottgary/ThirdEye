@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+frontend/build/
+frontend/dist/
+
+# Data and logs
+data/
+logs/
+
+# Test coverage
+coverage/
+
+# Environment files
+.env
+.env.*

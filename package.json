@@ -1,0 +1,54 @@
+{
+  "name": "thirdeye",
+  "version": "2.0.0",
+  "description": "Slack outage detector for 3rd party SaaS applications",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "dev": "NODE_ENV=development node src/index.mjs",
+    "test": "node --test tests/**/*.test.mjs",
+    "test:watch": "node --test --watch tests/**/*.test.mjs",
+    "lint": "eslint src/ --ext .mjs",
+    "lint:fix": "eslint src/ --ext .mjs --fix",
+    "logs": "tail -f logs/thirdeye.log",
+    "logs:errors": "grep ERROR logs/thirdeye.log | tail -20",
+    "db:backup": "cp data/thirdeye.db data/thirdeye.db.backup.$(date +%Y%m%d-%H%M%S)",
+    "db:query": "sqlite3 data/thirdeye.db",
+    "db:reset-alert-state": "sqlite3 data/thirdeye.db 'DELETE FROM alert_state;'",
+    "docker:build": "docker build -t thirdeye:latest .",
+    "docker:run": "docker run --env-file .env -p 3000:3000 thirdeye:latest"
+  },
+  "keywords": [
+    "slack",
+    "monitoring",
+    "outage-detection",
+    "rss",
+    "status-page"
+  ],
+  "author": "Your Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.777.0",
+    "@okta/jwt-verifier": "^4.0.2",
+    "@slack/bolt": "^4.2.1",
+    "@slack/web-api": "^7.9.1",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^11.0.0",
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.1",
+    "node-cache": "^5.1.2",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.77.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1"
+  }
+}

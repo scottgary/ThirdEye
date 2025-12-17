@@ -1,0 +1,268 @@
+app_name,app_status,app_id,group_id,is_group,public_page,last_incident,rss_feed_url,polling_interval,max_item_age_days,component_regex
+1Password,operational,1,,TRUE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,
+1Password 1Password Connect,operational,23,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,1password|connect
+1Password 1Password Connect,operational,24,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,1password|connect
+1Password 1Password.com website,operational,25,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,1password.com|website
+1Password Access to passwords and other items,operational,26,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,access|to|passwords|and|other|items
+1Password Admin console,operational,27,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,admin|console
+1Password Billing,operational,28,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,billing
+1Password Command Line Interface (CLI),operational,29,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,command|line|interface|cli
+1Password Events API and Reporting,operational,30,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,events|api|apis|and|reporting
+1Password Item Sharing,operational,31,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,item|sharing
+1Password Multi-factor Authentication (MFA),operational,32,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,multi-factor|auth|authentication|mfa
+1Password Partnership API,operational,33,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,partnership|api|apis
+1Password Saving password and other items,operational,34,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,saving|password|and|other|items
+1Password Service Accounts,operational,35,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,service|accounts
+1Password Sign in,operational,36,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,sign|in
+1Password Sign up,operational,37,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,sign|up
+1Password SSO (Single Sign On),operational,38,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,sso|single|sign|on
+1Password Syncing items between your devices,operational,39,1,FALSE,https://status.1password.com/,2025-11-18,https://status.1password.com/api/v2/status.json,300000,7,syncing|items|between|your|devices
+AWS,operational,2,,TRUE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,,300000,7,
+AWS amplify-us-east-1,operational,40,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/amplify-us-east-1.rss,500000,7,amplify-us-east-1
+AWS amplify-us-east-2,operational,41,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/amplify-us-east-2.rss,500000,7,amplify-us-east-2
+AWS apigateway-us-east-1,operational,42,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/apigateway-us-east-1.rss,500000,7,api|apisgateway-us-east-1
+AWS apigateway-us-east-2,operational,43,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/apigateway-us-east-2.rss,500000,7,api|apisgateway-us-east-2
+AWS appconfig-us-east-1,operational,44,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/appconfig-us-east-1.rss,500000,7,appconfig-us-east-1
+AWS appconfig-us-east-2,operational,45,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/appconfig-us-east-2.rss,500000,7,appconfig-us-east-2
+AWS appflow-us-east-1,operational,46,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/appflow-us-east-1.rss,500000,7,appflow-us-east-1
+AWS appflow-us-east-2,operational,47,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/appflow-us-east-2.rss,500000,7,appflow-us-east-2
+AWS appmesh-us-east-1,operational,48,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/appmesh-us-east-1.rss,500000,7,appmesh-us-east-1
+AWS appmesh-us-east-2,operational,49,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/appmesh-us-east-2.rss,500000,7,appmesh-us-east-2
+AWS apprunner-us-east-1,operational,50,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/apprunner-us-east-1.rss,500000,7,apprunner-us-east-1
+AWS apprunner-us-east-2,operational,51,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/apprunner-us-east-2.rss,500000,7,apprunner-us-east-2
+AWS appsync-us-east-1,operational,52,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/appsync-us-east-1.rss,500000,7,appsync-us-east-1
+AWS appsync-us-east-2,operational,53,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/appsync-us-east-2.rss,500000,7,appsync-us-east-2
+AWS rds-us-east-1,operational,54,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/rds-us-east-1.rss,500000,7,rds-us-east-1
+AWS rds-us-east-2,operational,55,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/rds-us-east-2.rss,500000,7,rds-us-east-2
+AWS securityhub-us-east-1,operational,56,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/securityhub-us-east-1.rss,500000,7,securityhub-us-east-1
+AWS securityhub-us-east-2,operational,57,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/securityhub-us-east-2.rss,500000,7,securityhub-us-east-2
+AWS vpc-us-east-1,operational,58,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/vpc-us-east-1.rss,500000,7,vpc-us-east-1
+AWS vpc-us-east-2,operational,59,2,FALSE,https://health.aws.amazon.com/health/status?path=service-history,2025-11-20,https://status.aws.amazon.com/rss/vpc-us-east-2.rss,500000,7,vpc-us-east-2
+Claude,operational,3,,TRUE,https://status.claude.com/,2025-11-20,https://status.claude.com/api/v2/status.json,300000,7,
+Claude Claude API (api.anthropic.com),operational,60,3,FALSE,https://status.claude.com/,2025-11-20,https://status.claude.com/api/v2/status.json,300000,7,claude|api|apis|api|apis.anthropic.com
+Claude Claude Code,operational,61,3,FALSE,https://status.claude.com/,2025-11-20,https://status.claude.com/api/v2/status.json,300000,7,claude|code
+Claude claude.ai,operational,62,3,FALSE,https://status.claude.com/,2025-11-20,https://status.claude.com/api/v2/status.json,300000,7,claude.ai
+Claude platform.claude.com (formerly console.anthropic.com),operational,63,3,FALSE,https://status.claude.com/,2025-11-20,https://status.claude.com/api/v2/status.json,300000,7,platform.claude.com|formerly|console.anthropic.com
+Cloudflare,operational,4,,TRUE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,
+Cloudflare Access,operational,64,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,access
+Cloudflare AI Gateway,operational,65,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,^AI Gateway$
+Cloudflare Always Online,operational,66,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,always|online
+Cloudflare Analytics,operational,67,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,analytics
+Cloudflare API,operational,68,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,api|apis
+Cloudflare API Shield,operational,69,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,api|apis|shield
+Cloudflare Apps Marketplace,operational,70,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,apps|marketplace
+Cloudflare Area 1 - API,operational,71,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,area|1|-|api|apis
+Cloudflare Area 1 - Dash,operational,72,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,area|1|-|dash
+Cloudflare Argo Smart Routing,operational,73,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,argo|smart|routing
+Cloudflare Audit Logs,operational,74,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,audit|logs
+Cloudflare Authoritative DNS,operational,75,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,authoritative|dns
+Cloudflare Bring Your Own IP (BYOIP),operational,76,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,bring|your|own|ip|byoip
+Cloudflare Browser Isolation,operational,77,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,browser|isolation
+Cloudflare Browser Rendering,operational,78,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,browser|rendering
+Cloudflare Dashboard,operational,79,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,dashboard
+Cloudflare Data Loss Prevention (DLP),operational,80,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,data|loss|prevention|dlp
+Cloudflare Developer's Site,operational,81,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,developer's|site
+Cloudflare DNS Firewall,operational,82,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,dns|firewall
+Cloudflare DNS Root Servers,operational,83,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,dns|root|servers
+Cloudflare Email Routing,operational,84,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,email|routing
+Cloudflare Firewall,operational,85,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,firewall
+Cloudflare Gateway,operational,86,4,FALSE,https://www.cloudflarestatus.com/,2025-11-24,https://www.cloudflarestatus.com/api/v2/status.json,300000,7,gateway
+Confluence,operational,5,,TRUE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,
+Confluence Administration,operational,87,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,administration
+Confluence Authentication and User Management,operational,88,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,auth|authentication|and|user|management
+Confluence Cloud to Cloud Migrations - Copy Product Data,operational,89,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,cloud|to|cloud|migrations|-|copy|product|data
+Confluence Comments,operational,90,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,comments
+Confluence Confluence Automations,operational,91,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,confluence|automations
+Confluence Create and Edit,operational,92,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,create|and|edit
+Confluence Marketplace Apps,operational,93,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,marketplace|apps
+Confluence Notifications,operational,94,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,notifications
+Confluence Purchasing & Licensing,operational,95,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,purchasing|and|licensing
+Confluence Search,operational,96,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,search
+Confluence View Content,operational,97,5,FALSE,https://confluence.status.atlassian.com/,2025-11-18,https://confluence.status.atlassian.com/api/v2/status.json,300000,7,view|content
+Contentful,operational,6,,TRUE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,
+Contentful Assets CDN,operational,98,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,assets|cdn
+Contentful Authentication service,operational,99,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,auth|authentication|service
+Contentful Compose,operational,100,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,compose
+Contentful Content Delivery API,operational,101,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,content|delivery|api|apis
+Contentful Content Management API,operational,102,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,content|management|api|apis
+Contentful GraphQL Content API,operational,103,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,graphql|content|api|apis
+Contentful Image API,operational,104,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,image|api|apis
+Contentful Launch,operational,105,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,launch
+Contentful Scheduled Publishing,operational,106,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,scheduled|publishing
+Contentful Studio,operational,107,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,studio
+Contentful Taxonomy Delivery API,operational,108,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,taxonomy|delivery|api|apis
+Contentful Transactional Emails,operational,109,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,transactional|emails
+Contentful Web App,operational,110,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,web|app
+Contentful Webhooks,operational,111,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,webhooks
+Contentful Website,operational,112,6,FALSE,https://www.contentfulstatus.com/,2025-11-21,https://www.contentfulstatus.com/history.rss,300000,7,website
+Datadog,operational,7,,TRUE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,
+Datadog US1 Agent Repository,operational,113,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|agent|repository
+Datadog US1 APM,operational,114,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|apm
+Datadog US1 App Builder,operational,115,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|app|builder
+Datadog US1 Application Security Management,operational,116,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|application|security|management
+Datadog US1 Application Vulnerability Management,operational,117,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|application|vulnerability|management
+Datadog US1 Audit Trail,operational,118,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|audit|trail
+Datadog US1 CI Visibility,operational,119,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|ci|visibility
+Datadog US1 Cloud Cost Management,operational,120,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|cloud|cost|management
+Datadog US1 Cloud Network Monitoring,operational,121,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|cloud|network|monitoring
+Datadog US1 Cloud Security Management,operational,122,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|cloud|security|management
+Datadog US1 Cloud SIEM,operational,123,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|cloud|siem
+Datadog US1 Code Security,operational,124,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|code|security
+Datadog US1 Data Jobs Monitoring,operational,125,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|data|jobs|monitoring
+Datadog US1 Data Streams Monitoring,operational,126,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|data|streams|monitoring
+Datadog US1 Database Monitoring,operational,127,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|database|monitoring
+Datadog US1 Incident Response,operational,128,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|incident|response
+Datadog US1 LLM Observability,operational,129,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|llm|observability
+Datadog US1 Log Management,operational,130,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|log|management
+Datadog US1 Metrics and Infra Monitoring,operational,131,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|metrics|and|infra|monitoring
+Datadog US1 Mobile Application,operational,132,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|mobile|application
+Datadog US1 Monitors,operational,133,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|monitors
+Datadog US1 NDM,operational,134,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|ndm
+Datadog US1 Observability Pipelines,operational,135,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|observability|pipelines
+Datadog US1 Profiling,operational,136,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|profiling
+Datadog US1 RUM,operational,137,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|rum
+Datadog US1 Sensitive Data Scanner,operational,138,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|sensitive|data|scanner
+Datadog US1 Serverless,operational,139,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|serverless
+Datadog US1 Synthetics,operational,140,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|synthetics
+Datadog US1 Universal Service Monitoring,operational,141,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|universal|service|monitoring
+Datadog US1 Web Application,operational,142,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|web|application
+Datadog US1 Workflow Automation,operational,143,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|workflow|automation
+Datadog US1 Workload Protection,operational,144,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|workload|protection
+Datadog US1 www.datadoghq.com,operational,145,7,FALSE,https://status.datadoghq.com/,2025-11-19,https://status.datadoghq.com/api/v2/status.json,300000,7,us1|www.datadoghq.com
+Fastly,operational,8,,TRUE,https://www.fastlystatus.com/,2025-11-20,https://www.fastlystatus.com/rss,300000,7,
+Figma,operational,9,,TRUE,https://status.figma.com/,2025-11-18,https://status.figma.com/history.rss,300000,7,
+Figma APIs & Web Application,operational,164,9,FALSE,https://status.figma.com/,2025-11-18,https://status.figma.com/history.rss,300000,7,api|apiss|and|web|application
+Figma Real-time collaboration server,operational,165,9,FALSE,https://status.figma.com/,2025-11-18,https://status.figma.com/history.rss,300000,7,real-time|collaboration|server
+Google Apps Admin Console,operational,166,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|admin|console
+Google Apps Analytics,operational,167,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|analytics
+Google Apps Blogger,operational,168,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|blogger
+Google Apps Calendar,operational,169,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|calendar
+Google Apps Docs,operational,170,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|docs
+Google Apps Drive,operational,171,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|drive
+Google Apps Gmail,operational,172,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|gmail
+Google Apps Google Calendar,operational,173,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|calendar
+Google Apps Google Chat,operational,174,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|chat
+Google Apps Google Cloud Search,operational,175,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|cloud|search
+Google Apps Google Docs,operational,176,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|docs
+Google Apps Google Drive,operational,177,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|drive
+Google Apps Google Forms,operational,178,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|forms
+Google Apps Google Groups,operational,179,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|groups
+Google Apps Google Keep,operational,180,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|keep
+Google Apps Google Meet,operational,181,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|meet
+Google Apps Google Sheets,operational,182,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|sheets
+Google Apps Google Sites,operational,183,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|sites
+Google Apps Google Slides,operational,184,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|slides
+Google Apps Google Tasks,operational,185,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|tasks
+Google Apps Google Vault,operational,186,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|vault
+Google Apps Google Voice,operational,187,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|voice
+Google Apps Google Workspace Support,operational,188,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|google|workspace|support
+Google Apps Groups,operational,189,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|groups
+Google Apps Maps,operational,190,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|maps
+Google Apps Sheets,operational,191,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|sheets
+Google Apps Sites,operational,192,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|sites
+Google Apps Slides,operational,193,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|slides
+Google Apps Vault,operational,194,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|vault
+Google Apps Voice,operational,195,10,FALSE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,apps|voice
+Google Workspace,operational,10,,TRUE,https://www.google.com/appsstatus/dashboard/,2025-10-25,https://www.google.com/appsstatus/dashboard/en/feed.atom,300000,7,
+Jira,operational,11,,TRUE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,
+Jira Administration,operational,196,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,administration
+Jira Authentication and User Management,operational,197,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,auth|authentication|and|user|management
+Jira Automation for Jira,operational,198,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,automation|for|jira
+Jira Create and edit,operational,199,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,create|and|edit
+Jira Marketplace,operational,200,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,marketplace
+Jira Mobile,operational,201,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,mobile
+Jira Notifications,operational,202,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,notifications
+Jira Purchasing & Licensing,operational,203,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,purchasing|and|licensing
+Jira Search,operational,204,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,search
+Jira Viewing content,operational,205,11,FALSE,https://jira-software.status.atlassian.com/,2025-11-20,https://jira-software.status.atlassian.com/api/v2/status.json,300000,7,viewing|content
+Jira Service Management,operational,12,,TRUE,https://jira-service-management.status.atlassian.com/,2025-11-18,https://jira-service-management.status.atlassian.com/api/v2/status.json,300000,7,
+Jira Service Management Assist,operational,206,12,FALSE,https://jira-service-management.status.atlassian.com/,2025-11-18,https://jira-service-management.status.atlassian.com/api/v2/status.json,300000,7,service|management|assist
+Jira Service Management Authentication and User Management,operational,207,12,FALSE,https://jira-service-management.status.atlassian.com/,2025-11-18,https://jira-service-management.status.atlassian.com/api/v2/status.json,300000,7,service|management|auth|authentication|and|user|management
+Jira Service Management Automation for Jira,operational,208,12,FALSE,https://jira-service-management.status.atlassian.com/,2025-11-18,https://jira-service-management.status.atlassian.com/api/v2/status.json,300000,7,service|management|automation|for|jira
+Jira Service Management Jira Service Management Email Requests,operational,209,12,FALSE,https://jira-service-management.status.atlassian.com/,2025-11-18,https://jira-service-management.status.atlassian.com/api/v2/status.json,300000,7,service|management|jira|service|management|email|requests
+Jira Service Management Jira Service Management Web,operational,210,12,FALSE,https://jira-service-management.status.atlassian.com/,2025-11-18,https://jira-service-management.status.atlassian.com/api/v2/status.json,300000,7,service|management|jira|service|management|web
+Jira Service Management Purchasing & Licensing,operational,211,12,FALSE,https://jira-service-management.status.atlassian.com/,2025-11-18,https://jira-service-management.status.atlassian.com/api/v2/status.json,300000,7,service|management|purchasing|and|licensing
+Jira Service Management Service Portal,operational,212,12,FALSE,https://jira-service-management.status.atlassian.com/,2025-11-18,https://jira-service-management.status.atlassian.com/api/v2/status.json,300000,7,service|management|service|portal
+Okta,operational,13,,TRUE,https://status.okta.com/,2025-11-19,https://feeds.feedburner.com/OktaStatusRSS,300000,7,
+Okta System Status,operational,213,13,FALSE,https://status.okta.com/,2025-11-19,https://feeds.feedburner.com/OktaStatusRSS,300000,7,system|status
+Redis,operational,14,,TRUE,https://status.redis.io/,2025-11-20,https://status.redis.io/api/v2/status.json,300000,7,
+Redis Admin Console,operational,214,14,FALSE,https://status.redis.io/,2025-11-20,https://status.redis.io/api/v2/status.json,300000,7,admin|console
+Redis DNS Resolvers,operational,215,14,FALSE,https://status.redis.io/,2025-11-20,https://status.redis.io/api/v2/status.json,300000,7,dns|resolvers
+Redis Heroku Integration,operational,216,14,FALSE,https://status.redis.io/,2025-11-20,https://status.redis.io/api/v2/status.json,300000,7,heroku|integration
+Redis REST API,operational,217,14,FALSE,https://status.redis.io/,2025-11-20,https://status.redis.io/api/v2/status.json,300000,7,rest|api|apis
+Sentry,operational,15,,TRUE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,
+Sentry API,operational,218,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,api|apis
+Sentry Custom Metrics (beta),operational,219,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,custom|metrics|beta
+Sentry Dashboard,operational,220,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,dashboard
+Sentry Integration Pipeline,operational,221,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,integration|pipeline
+Sentry SAML-Based Single Sign-On,operational,222,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,saml-based|single|sign-on
+Sentry Slack,operational,223,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,slack
+Sentry US Attachment Ingestion,operational,224,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|attachment|ingestion
+Sentry US Cron Monitoring,operational,225,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|cron|monitoring
+Sentry US Error Ingestion,operational,226,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|error|ingestion
+Sentry US Errors Alerting,operational,227,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|errors|alerting
+Sentry US Profile Ingestion,operational,228,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|profile|ingestion
+Sentry US Replay Ingestion,operational,229,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|replay|ingestion
+Sentry US Span Ingestion,operational,230,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|span|ingestion
+Sentry US Spans Alerting,operational,231,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|spans|alerting
+Sentry US Transaction Ingestion,operational,232,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|transaction|ingestion
+Sentry US Transactions Alerting,operational,233,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|transactions|alerting
+Sentry US Uptime Monitoring,operational,234,15,FALSE,https://status.sentry.io/,2025-11-18,https://status.sentry.io/api/v2/status.json,300000,7,us|uptime|monitoring
+Slack,operational,16,,TRUE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,
+Slack Apps/Integrations,operational,235,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,apps|integrations
+Slack Apps/Integrations/APIs,operational,236,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,apps|integrations|api|apiss
+Slack Calls,operational,237,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,calls
+Slack Connections,operational,238,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,connections
+Slack Link Previews,operational,239,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,link|previews
+Slack Login/SSO,operational,240,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,login|sso
+Slack Messaging,operational,241,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,messaging
+Slack Notifications,operational,242,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,notifications
+Slack Posts/Files,operational,243,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,posts|files
+Slack Search,operational,244,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,search
+Slack Workspace/Org Administration,operational,245,16,FALSE,https://slack-status.com/,2025-11-20,https://slack-status.com/feed/rss,300000,7,workspace|org|administration
+Talkdesk,operational,17,,TRUE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,
+Talkdesk Talkdesk API (Talkdesk Platform),operational,246,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|api|apis|talkdesk|platform
+Talkdesk Talkdesk AppConnect™ (Marketplace),operational,247,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|appconnect™|marketplace
+Talkdesk Talkdesk Connections™ (Talkdesk Platform),operational,248,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|connections™|talkdesk|platform
+Talkdesk Talkdesk Digital Connect™ (Talkdesk Omnichannel Engagement),operational,249,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|digital|connect™|talkdesk|omnichannel|engagement
+Talkdesk Talkdesk Explore™ Reporting (Talkdesk Platform),operational,250,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|explore™|reporting|talkdesk|platform
+Talkdesk Talkdesk for Salesforce (Talkdesk Integrations),operational,251,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|for|salesforce|talkdesk|integrations
+Talkdesk Talkdesk Interaction Analytics™ (Talkdesk Ascend AI),operational,252,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|interaction|analytics™|talkdesk|ascend|ai
+Talkdesk Talkdesk Live™ Dashboard (Talkdesk Platform),operational,253,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|live™|dashboard|talkdesk|platform
+Talkdesk Talkdesk Login (Talkdesk Platform),operational,254,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|login|talkdesk|platform
+Talkdesk Talkdesk Phone™ (Talkdesk Voice),operational,255,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|phone™|talkdesk|voice
+Talkdesk Talkdesk ServiceNow Connector (Talkdesk Integrations),operational,256,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|servicenow|connector|talkdesk|integrations
+Talkdesk Talkdesk Slack Connector (Talkdesk Integrations),operational,257,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|slack|connector|talkdesk|integrations
+Talkdesk Talkdesk Zendesk Connector (Talkdesk Integrations),operational,258,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|zendesk|connector|talkdesk|integrations
+Talkdesk Talkdesk Zoom Connector (Talkdesk Integrations),operational,259,17,FALSE,https://status.talkdesk.com/,2025-11-16,https://status.talkdesk.com/history.rss,300000,7,talkdesk|zoom|connector|talkdesk|integrations
+Workato,operational,18,,TRUE,https://status.workato.com/,2025-11-20,https://status.workato.com/history.rss,300000,7,
+Workato Americas,operational,260,18,FALSE,https://status.workato.com/,2025-11-20,https://status.workato.com/history.rss,300000,7,americas
+Zoom,operational,19,,TRUE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,
+Zoom Closed Captioning,operational,261,19,FALSE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,closed|captioning
+Zoom In-Meeting Chat/Polling,operational,262,19,FALSE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,in-meeting|chat|polling
+Zoom Live Transcription,operational,263,19,FALSE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,live|transcription
+Zoom Meeting Dial-in/Telephony,operational,264,19,FALSE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,meeting|dial-in|telephony
+Zoom Recording,operational,265,19,FALSE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,recording
+Zoom Zoom Meeting Invite,operational,266,19,FALSE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,zoom|meeting|invite
+Zoom Zoom Meetings,operational,267,19,FALSE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,zoom|meetings
+Zoom Zoom Webinars,operational,268,19,FALSE,https://www.zoomstatus.com/,2025-11-20,https://www.zoomstatus.com/api/v2/status.json,300000,7,zoom|webinars
+Glean Service,operational,269,20,FALSE,https://status.glean.com/,2025-09-13,https://status.glean.com/history.rss,300000,7,service
+Glean,operational,20,,TRUE,https://status.glean.com/,2025-09-13,https://status.glean.com/history.rss,300000,7,
+OpenAI,operational,21,,TRUE,https://status.openai.com/,2025-12-03,https://status.openai.com/api/v2/status.json,300000,7,
+OpenAI API,operational,277,21,FALSE,https://status.openai.com/,2025-12-03,https://status.openai.com/api/v2/status.json,300000,7,api
+OpenAI Connectors,operational,278,21,FALSE,https://status.openai.com/,2025-12-03,https://status.openai.com/api/v2/status.json,300000,7,connector
+OpenAI ChatGPT,operational,279,21,FALSE,https://status.openai.com/,2025-12-03,https://status.openai.com/api/v2/status.json,300000,7,conversation|chat
+OpenAI Codex,operational,280,21,FALSE,https://status.openai.com/,2025-12-03,https://status.openai.com/api/v2/status.json,300000,7,codex
+OpenAI GPTs,operational,281,21,FALSE,https://status.openai.com/,2025-12-03,https://status.openai.com/api/v2/status.json,300000,7,gpts
+Docker Services,operational,271,22,FALSE,https://www.dockerstatus.com/,2025-11-22,https://www.dockerstatus.com/pages/533c6539221ae15e3f000031/rss,300000,7,services
+Docker,operational,22,,TRUE,https://www.dockerstatus.com/,2025-11-22,https://www.dockerstatus.com/pages/533c6539221ae15e3f000031/rss,300000,7,
+
+Tailscale,operational,282,,TRUE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
+Tailscale API,operational,283,282,FALSE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
+Tailscale Admin console,operational,284,282,FALSE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
+Tailscale Coordination server,operational,285,282,FALSE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
+Tailscale DERP relay servers,operational,286,282,FALSE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
+Tailscale Certificates,operational,287,282,FALSE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
+Tailscale Mullvad exit nodes,operational,288,282,FALSE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
+Tailscale Homepage and Documentation,operational,289,282,FALSE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
+Tailscale Package server,operational,290,282,FALSE,https://status.tailscale.com/,2025-12-12,https://status.tailscale.com/feed.rss,300000,2,
